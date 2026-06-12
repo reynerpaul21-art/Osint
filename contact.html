@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - ODP</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#165DFF',
+            secondary: '#36CFC9',
+            dark: '#1D2129',
+            light: '#F2F3F5'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sans text-dark bg-white">
+  <!-- Navigation -->
+  <nav class="fixed w-full bg-white/95 backdrop-blur-sm z-50 shadow-md">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+      <div class="flex items-center gap-2">
+        <div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center text-white font-bold text-lg">ODP</div>
+        <span class="text-xl font-bold text-primary">Osint.</span>
+      </div>
+      <div class="hidden md:flex gap-8">
+        <a href="index.html" class="font-medium hover:text-primary transition">Home</a>
+        <a href="features.html" class="font-medium hover:text-primary transition">Features</a>
+        <a href="technology.html" class="font-medium hover:text-primary transition">Technology</a>
+        <a href="awards.html" class="font-medium hover:text-primary transition">Awards</a>
+        <a href="contact.html" class="font-medium text-primary">Contact</a>
+      </div>
+      <button class="md:hidden text-dark text-xl">
+        <i class="fa fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="pt-28 pb-16 bg-gradient-to-br from-blue-50 to-cyan-50">
+    <div class="container mx-auto px-4 text-center">
+      <h1 class="text-[clamp(2rem,4vw,3.5rem)] font-bold text-dark">Get Protected Today</h1>
+      <p class="mt-4 text-lg text-gray-700 max-w-2xl mx-auto">Secure your reputation during elections and all year round.</p>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-12">
+        <div>
+          <h2 class="text-2xl font-bold mb-6">Contact Information</h2>
+          <p class="text-gray-700 mb-8">Osint. — Official provider of ODP Open‑Source Intelligence Defense Platform.</p>
+          
+          <div class="space-y-4 mb-8">
+            <div class="flex items-center gap-4">
+              <div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center"><i class="fa fa-envelope"></i></div>
+              <div>
+                <p class="text-sm text-gray-500">Primary Email</p>
+                <p class="font-medium">reynerpaul516@gmail.com</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center"><i class="fa fa-envelope"></i></div>
+              <div>
+                <p class="text-sm text-gray-500">Support Email</p>
+                <p class="font-medium">reynerpaul21@gmail.com</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-green-50 border-l-4 border-green-500 p-4 rounded-r-lg">
+            <h4 class="font-bold text-green-700 mb-1">100% Legal & Compliant</h4>
+            <p class="text-green-600 text-sm">Fully compliant with Philippine Data Privacy Act and Cybercrime laws. Only public information is collected and analyzed.</p>
+          </div>
+        </div>
+
+        

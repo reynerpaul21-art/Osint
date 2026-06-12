@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ODP - OSINT Defense Platform</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#165DFF',
+            secondary: '#36CFC9',
+            dark: '#1D2129',
+            light: '#F2F3F5'
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .content-auto {
+        content-visibility: auto;
+      }
+      .scroll-smooth {
+        scroll-behavior: smooth;
+      }
+      .text-shadow {
+        text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      }
+      .card-hover {
+        @apply transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+      }
+    }
+  </style>
+</head>
+<body class="font-sans text-dark bg-white scroll-smooth">
+  <!-- Navigation -->
+  <nav class="fixed w-full bg-white/95 backdrop-blur-sm z-50 shadow-md">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+      <div class="flex items-center gap-2">
+        <div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center text-white font-bold text-lg">ODP</div>
+        <span class="text-xl font-bold text-primary">Osint.</span>
+      </div>
+      <div class="hidden md:flex gap-8">
+        <a href="index.html" class="font-medium text-primary">Home</a>
+        <a href="features.html" class="font-medium hover:text-primary transition">Features</a>
+        <a href="technology.html" class="font-medium hover:text-primary transition">Technology</a>
+        <a href="awards.html" class="font-medium hover:text-primary transition">Awards</a>
+        <a href="contact.html" class="font-medium hover:text-primary transition">Contact</a>
+      </div>
+      <button class="md:hidden text-dark text-xl">
+        <i class="fa fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="pt-28 pb-20 bg-gradient-to-br from-blue-50 to-cyan-50">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col md:flex-row items-center gap-12">
+        <div class="md:w-1/2">
+          <h1 class="text-[clamp(2.5rem,5vw,4rem)] font-bold text-dark leading-tight text-shadow">
+            Open Source Intelligence <span class="text-primary">Defense Platform</span>
+          </h1>
+          <p class="mt-6 text-lg text-gray-700 leading-relaxed">
+            Advanced AI‑powered protection for political candidates, public figures, and brands. Secure your reputation online during elections and beyond.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="features.html" class="px-8 py-3 bg-primary text-white rounded-lg font-medium shadow-lg hover:bg-primary/90 transition">
+              Explore Features
+            </a>
+            <a href="contact.html" class="px-8 py-3 bg-white text-primary border-2 border-primary rounded-lg font-medium hover:bg-blue-50 transition">
+              Get Protected
+            </a>
+          </div>
+        </div>
+        <div class="md:w-1/2">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+               alt="Cybersecurity defense" class="rounded-2xl shadow-2xl w-full h-auto">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold text-dark">What is ODP?</h2>
+        <div class="w-20 h-1 bg-primary mx-auto mt-4 mb-6 rounded-full"></div>
+        <p class="text-gray-700 text-lg">
+          The Open‑Source Intelligence Defense Platform (ODP) by Osint. is a complete system designed to protect candidates and organizations online. Powered by Webfox AI, it detects, analyzes, and eliminates threats across the entire internet.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-light p-8 rounded-2xl shadow-md card-hover">
+          <div class="w-14 h-14 rounded-xl bg-primary/10 text-primary flex items-center justify-center text-2xl mb-6">
+            <i class="fa fa-shield"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">24/7 Protection</h3>
+          <p class="text-gray-600">Continuously scans social media, deep web, forums, news sites and more — 24 hours a day, 7 days a week.</p>
+        </div>
+
+        <div class="bg-light p-8 rounded-2xl shadow-md card-hover">
+          <div class="w-14 h-14 rounded-xl bg-secondary/10 text-secondary flex items-center justify-center text-2xl mb-6">
+            <i class="fa fa-brain"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">AI‑Powered</h3>
+          <p class="text-gray-600">Uses Machine Learning, NLP and Computer Vision to detect fake news, bashers, impersonation and malicious content automatically.</p>
+        </div>
+
+        <div class="bg-light p-8 rounded-2xl shadow-md card-hover">
+          <div class="w-14 h-14 rounded-xl bg-green-500/10 text-green-600 flex items-center justify-center text-2xl mb-6">
+            <i class="fa fa-trash"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Legal Takedowns</h3>
+          <p class="text-gray-600">Not just alerts — we legally remove, block and delete harmful content, fake accounts and propaganda from all major platforms.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Use Case -->
+  <section class="py-20 bg-gradient-to-br from-blue-50 to-cyan-50">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col md:flex-row-reverse items-center gap-12">
+        <div class="md:w-1/2">
+          <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold text-dark">Essential for Elections & Public Figures</h2>
+          <p class="mt-4 text-gray-700 text-lg leading-relaxed">
+            Social media defines how voters see you. During election periods, attacks, lies and fake news spread instantly. ODP ensures only the truth and your good work reach the public.
+          </p>
+          <ul class="mt-6 space-y-3">
+            <li class="flex items-start gap-3">
+              <i class="fa fa-check-circle text-primary mt-1"></i>
+              <span>Protect your reputation from coordinated attacks</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa fa-check-circle text-primary mt-1"></i>
+              <span>Detect threats before they go viral</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa fa-check-circle text-primary mt-1"></i>
+              <span>Maintain trust and high approval ratings</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa fa-check-circle text-primary mt-1"></i>
+              <span>Used by top companies and leaders worldwide</span>
+            </li>
+          </ul>
+        </div>
+        <div class="md:w-1/2">
+          <img src="https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+               alt="Political campaign protection" class="rounded-2xl shadow-xl w-full h-auto">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-12">
+    <div class="container mx-auto px-4">
+      <div class="grid md:grid-cols-4 gap-8">
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center text-white font-bold text-lg">ODP</div>
+            <span class="text-xl font-bold">Osint.span>
+          </div>
+          <p class="text-gray-400">Advanced OSINT Defense & Reputation Protection</p>
+        </div>
+        <div>
+          <h4 class="font-bold text-lg mb-3">Pages</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+            <li><a href="features.html" class="hover:text-white transition">Features</a></li>
+            <li><a href="technology.html" class="hover:text-white transition">Technology</a></li>
+            <li><a href="awards.html" class="hover:text-white transition">Awards</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-lg mb-3">Contact</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li><i class="fa fa-envelope mr-2"></i> reynerpaul516@gmail.com</li>
+            <li><i class="fa fa-envelope mr-2"></i> reynerpaul21@gmail.com</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-lg mb-3">Legal</h4>
+          <p class="text-gray-400 text-sm">100% compliant with Data Privacy Act and Philippine laws — only public data collected.</p>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 mt-10 pt-6 text-center text-gray-500 text-sm">
+        © 2025 Osint. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Simple mobile menu toggle
+    document.querySelector('nav button').addEventListener('click', function() {
+      const menu = document.querySelector('nav div:nth-child(2)');
+      menu.classList.toggle('hidden');
+      menu.classList.toggle('flex');
+      menu.classList.toggle('flex-col');
+      menu.classList.toggle('absolute');
+      menu.classList.toggle('top-16');
+      menu.classList.toggle('right-4');
+      menu.classList.toggle('bg-white');
+      menu.classList.toggle('p-4');
+      menu.classList.toggle('rounded-lg');
+      menu.classList.toggle('shadow-lg');
+    });
+
+    // Animation on scroll
+    window.addEventListener('scroll', function() {
+      const nav = document.querySelector('nav');
+      if (window.scrollY > 50) {
+        nav.classList.add('shadow-lg');
+        nav.classList.add('bg-white');
+      } else {
+        nav.classList.remove('shadow-lg');
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Features - ODP</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#165DFF',
+            secondary: '#36CFC9',
+            dark: '#1D2129',
+            light: '#F2F3F5'
+          }
+        }
+      }
+    }
+  </script>
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .card-hover { @apply transition-all duration-300 hover:shadow-lg hover:-translate-y-1; }
+    }
+  </style>
+</head>
+<body class="font-sans text-dark bg-white">
+  <!-- Navigation -->
+  <nav class="fixed w-full bg-white/95 backdrop-blur-sm z-50 shadow-md">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+      <div class="flex items-center gap-2">
+        <div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center text-white font-bold text-lg">ODP</div>
+        <span class="text-xl font-bold text-primary">Osint.</span>
+      </div>
+      <div class="hidden md:flex gap-8">
+        <a href="index.html" class="font-medium hover:text-primary transition">Home</a>
+        <a href="features.html" class="font-medium text-primary">Features</a>
+        <a href="technology.html" class="font-medium hover:text-primary transition">Technology</a>
+        <a href="awards.html" class="font-medium hover:text-primary transition">Awards</a>
+        <a href="contact.html" class="font-medium hover:text-primary transition">Contact</a>
+      </div>
+      <button class="md:hidden text-dark text-xl">
+        <i class="fa fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="pt-28 pb-16 bg-gradient-to-br from-blue-50 to-cyan-50">
+    <div class="container mx-auto px-4 text-center">
+      <h1 class="text-[clamp(2rem,4vw,3.5rem)] font-bold text-dark">Platform Features</h1>
+      <p class="mt-4 text-lg text-gray-700 max-w-2xl mx-auto">Complete protection from detection to removal — everything you need to secure your online reputation.</p>
+    </div>
+  </section>
+
+  <!-- Takedowns Section -->
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="max-w-3xl mx-auto mb-16">
+        <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold text-center mb-6">ODP Takedowns</h2>
+        <div class="w-20 h-1 bg-primary mx-auto mb-8 rounded-full"></div>
+        <p class="text-center text-gray-700 text-lg">Hide, block, delete and remove offending profiles, posts, and content automatically or on demand.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-12 items-center mb-20">
+        <div>
+          <h3 class="text-2xl font-bold mb-4">24/7 Intelligent Scanning</h3>
+          <p class="text-gray-700 mb-4">The AI continuously scans the entire internet. It takes action automatically based on your keywords, or sends alerts so you decide whether to remove or ignore.</p>
+          
+          <ul class="space-y-3 mt-6">
+            <li class="flex items-start gap-3">
+              <i class="fa fa-check text-primary mt-1"></i>
+              <span>Identify and remove threats across all platforms</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa fa-check text-primary mt-1"></i>
+              <span>Mitigate risks to your brand, people, locations and assets</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa fa-check text-primary mt-1"></i>
+              <span>Save time — our expert team handles all investigations and takedowns</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa fa-check text-primary mt-1"></i>
+              <span>Strengthen visibility and protection by eliminating harmful content</span>
+            </li>
+          </ul>
+        </div>
+        <div class="bg-light p-8 rounded-2xl shadow-md">
+          <h4 class="font-bold text-lg mb-4">Broad Data Source Coverage</h4>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="flex items-center gap-2"><i class="fa fa-globe text-primary"></i> <span>Social Media</span></div>
+            <div class="flex items-center gap-2"><i class="fa fa-user-secret text-primary"></i> <span>Deep & Dark Web</span></div>
+            <div class="flex items-center gap-2"><i class="fa fa-code text-primary"></i> <span>Code Sharing Sites</span></div>
+            <div class="flex items-center gap-2"><i class="fa fa-server text-primary"></i> <span>Domain Registries</span></div>
+            <div class="flex items-center gap-2"><i class="fa fa-shopping-cart text-primary"></i> <span>Web Marketplaces</span></div>
+            <div class="flex items-center gap-2"><i class="fa fa-mobile text-primary"></i> <span>Mobile App Stores</span></div>
+            <div class="flex items-center gap-2"><i class="fa fa-comments text-primary"></i> <span>Forums & Blogs</span></div>
+            <div class="flex items-center gap-2"><i class="fa fa-newspaper-o text-primary"></i> <span>News & Email</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Alerts Section -->
+      <div class="max-w-3xl mx-auto mb-16">
+        <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold text-center mb-6">ODP Alerts & Intelligence</h2>
+        <div class="w-20 h-1 bg-primary mx-auto mb-8 rounded-full"></div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-light p-8 rounded-2xl shadow-md card-hover">
+          <i class="fa fa-line-chart text-3xl text-primary mb-4"></i>
+          <h3 class="text-xl font-bold mb-3">Threat Landscape</h3>
+          <p class="text-gray-600">Summary reports show all risks, critical alerts, perpetrators, and affected entities. Know exactly who is attacking you and how severe it is.</p>
+        </div>
+
+        <div class="bg-light p-8 rounded-2xl shadow-md card-hover">
+          <i class="fa fa-pie-chart text-3xl text-primary mb-4"></i>
+          <h3 class="text-xl font-bold mb-3">Visualize Risks</h3>
+          <p class="text-gray-600">Custom dashboards and remediation reports. See exactly what has been removed, what is active, and your protection status in real‑time.</p>
+        </div>
+
+        <div class="bg-light p-8 rounded-2xl shadow-md card-hover">
+          <i class="fa fa-cogs text-3xl text-primary mb-4"></i>
+          <h3 class="text-xl font-bold mb-3">Custom Analysis</h3>
+          <p class="text-gray-600">Full control over your data. Custom reporting, filtering, and data manipulation tailored exactly to your campaign or business needs.</p>
+        </div>
+      </div>
+
+      <div class="mt-12 bg-primary/5 p-8 rounded-2xl text-center max-w-2xl mx-auto">
+        <p class="text-3xl font-bold text-primary mb-2">98.74%</p>
+        <p class="text-gray-700">Average threat detection accuracy</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-12">
+    <div class="container mx-auto px-4">
+      <div class="grid md:grid-cols-4 gap-8">
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center text-white font-bold text-lg">ODP</div>
+            <span class="text-xl font-bold">Osint.</span>
+          </div>
+          <p class="text-gray-400">Advanced OSINT Defense & Reputation Protection</p>
+        </div>
+        <div>
+          <h4 class="font-bold text-lg mb-3">Pages</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+            <li><a href="features.html" class="hover:text-white transition">Features</a></li>
+            <li><a href="technology.html" class="hover:text-white transition">Technology</a></li>
+            <li><a href="awards.html" class="hover:text-white transition">Awards</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-lg mb-3">Contact</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li><i class="fa fa-envelope mr-2"></i> reynerpaul516@gmail.com</li>
+            <li><i class="fa fa-envelope mr-2"></i> reynerpaul21@gmail.com</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-lg mb-3">Legal</h4>
+          <p class="text-gray-400 text-sm">100% compliant with Data Privacy Act and Philippine laws — only public data collected.</p>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 mt-10 pt-6 text-center text-gray-500 text-sm">
+        © 2025 Osint. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('nav button').addEventListener('click', function() {
+      const menu = document.querySelector('nav div:nth-child(2)');
+      menu.classList.toggle('hidden');
+      menu.classList.toggle('flex');
+      menu.classList.toggle('flex-col');
+      menu.classList.toggle('absolute');
+      menu.classList.toggle('top-16');
+      menu.classList.toggle('right-4');
+      menu.classList.toggle('bg-white');
+      menu.classList.toggle('p-4');
+      menu.classList.toggle('rounded-lg');
+      menu.classList.toggle('shadow-lg');
+    });
+  </script>
+</body>
+</html>
